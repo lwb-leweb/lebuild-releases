@@ -1,10 +1,10 @@
 {
-  "version": "1.5.0",
-  "tag": "v1.5.0",
+  "version": "1.6.0",
+  "tag": "v1.6.0",
   "requiresConfirmation": false,
   "minPhp": "8.2",
-  "notes": "Das neue Plugin Social Feed zeigt Beiträge und Profil-Kopf von Instagram-Profilen auf der Website. Content-Typen können Einträge live von einer externen API anzeigen, und Listen mit „Mehr laden“ können auf der ersten Seite mehr Einträge zeigen als auf den folgenden. Dazu kommen zahlreiche Fehlerbehebungen aus einer Prüfung des gesamten Codes, unter anderem beim Speichern, bei Uploads, beim Spamschutz der Formulare und bei der Login-Sperre.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.5.0.zip",
-  "sha256": "92c55419a4bf44cf3362fcdbd52071debc83f8fb4d0fa898cfbb8e6e04c382da",
-  "opensslSignature": "VyaPKrRP5lx+mUmSbF+upNlOVz92GPuVffLCTa5dv7HOh7cxEOs32vo03UcIW3WG17Bw4mFVK56CkReDhn+3zRzaHflYA5oEpIRbohIBigVGAtHdtgDXs4qgs0xmbjFM2Aclf0rL49y4bHpO7HMJe6aXhxdKWdNnopDVl90B+HrLqJGEqYZvhvc8JbUTIBCy/e5jLoAd52wj2FfLKhkJQKOMtUfSh+gPe6sd3OTxGVkj0wmeFpolYJD+QRcpFB0Beou983YW0T+PGB7lPu9DLdsEI3uLZ405f7s6YMYCkZvPsLglOPrJAmWTjTd3WNkcoLKTnLdy+p7bBo67wjb2pDBH0t/ZtPKgpKFj0063C56rOsD7hIKSpMd6ADhGztLM2SZf153igklFJLlpDQiI6GzKAQ0pPRzj3y9O6dP0HnUa4bl53qq55hgbVteJZ6laKwg0akDe8e03NkHy3XFCvzlkdUn+n2KSGeBEJlGPveM1BOaH8pMMS2lHYXTgbRwHK8+UwPgp4NMwu4aQqMLsSJJNPDYj+1KEB9RaZcOOYBUA+pFNmhN2/efelnGrQQbEU45qD6WHWyon7LgOqCToHCjiandKj3rgQz3fwssD1eSaBlZN/sOCuNGyGPtV7NXaT3LA2iueNUN6lHXvqycDbOq7KCyMgLzTtQRIWe5RPw0="
+  "notes": "Die Liste der Plugins einer Website ist einfacher aufgebaut: je Plugin eine Zeile mit seinem Zustand und seinen Tabellen. Ausgeschaltete Plugins bleiben bis zum Deinstallieren sichtbar. Dazu werden hohe Zahlen im Social Feed gekürzt angezeigt (3,1K).",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.6.0.zip",
+  "sha256": "5781c3a0ea4dc1b8a104b5e4e7116cd42ce429fe896dbabf2c892098ffe24aa7",
+  "opensslSignature": "EqlNd2FlfBtTgR7wfBMCUZJ9sETdFqDMfJxIKW5ZfP+GKrnGWVJCgwAsqlj6H8iUcL2xiKlizZOdPxIyhyePNlb1VebH+YyxxCnChCB91qXF8OxkiJIePk9IhTMYS5AO9klJoMsGIMJx60TBd7hrBTN45iiiLp46O7CQfsNb+tX4OaMt6VH2jq0p8ybbx/kBXSzhRsYW587hwEL/tiw3vvSbSh6VldI4AB/nzPO4FCktSFEu7jl+3S+U9PdhFAf190LoP4xiKIw9olqxtsDSVdHD6iAiHTRlH+HFXW78l2YqzN/DKealT7NzwO/DCzF5WIZIedjiOZfpsMFnGjlhEhvKtUmDhyUM4juO83VyI9vAKcm97NKAUw1JVMFhdM2K59SoAQa8Tokrt23emIb+LuySNURVK9Cc1DhGczLkXIer3fdh+76dFLmJmS4uWuUOZwO9lDYCn2jWO97RqLnwk2JpvlXM0ejj/RIAL7moiNrhIi4RQLwYClr+x/k2IG1HXN1aR/G6AxyCMb2yrmPCP3JCb+kA+dIFyk06RX422/sRaq+6s1CmQ7ETBTQTMsO+AFTViULHeUwQiBRIBHNSYmrlj38EN+8enqSS2Sx05QfkozE5wYaSIh9suDvTouoyd61RONng9NEoK8PYexriMrql3/vdQCLmFVEfEcmt6G4="
 }
