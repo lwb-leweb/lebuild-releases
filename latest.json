@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
-  "tag": "v1.4.0",
+  "version": "1.5.0",
+  "tag": "v1.5.0",
   "requiresConfirmation": false,
   "minPhp": "8.2",
-  "notes": "Sortieren geht jetzt überall durch Ziehen: Einträge einer Liste direkt auf der Seite, Zeilen, Blöcke und Bilder im Formular – mit der Maus, am Handy mit dem Finger und per Tastatur mit Alt und Pfeiltaste. Die Pfeile zum Verschieben entfallen. „Galerie bearbeiten“ zeigt im Seitenpanel die echte Galerie der Seite in den Breiten Desktop, Tablet und Handy; darin lassen sich Fotos ziehen, ersetzen, zuschneiden, entfernen und hochladen, und Bildtexte ändern sich beim Tippen sichtbar, noch bevor gespeichert wird.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.4.0.zip",
-  "sha256": "26effb82a5b3c8b42a5f2ec657f7f442a236927161de29a460e35fa711ea6605",
-  "opensslSignature": "cKFdLLagAUHuIK9cd1lCdJmKhW2m6eXEiNNmwxSmJ2f+RHlD7odQ0MjZpgMrdTLS8X3L6rlRVhVfvNZzZWGIO3uorzQJNSnS2O5L9YTeYI3bDoH1CeTkbWxW17fpBVUVQGYSCPIKCCs4d5fBbgN3JEqq7F8iSgU8VkR4ulGD0QrEne2Lk/Uyse881nStX2+GgnoQicbx7fv1SFGbNZTXTgoCydxEJe206++uBliYsmpRLY0LV8viEOLf93xeTgDIifx7AXTm+AZjrIZFV0k0qaMezhFDHPyM+asLuihkWUNLRQBCgMzqU6mqFMbXC2a/Lv0pHysR9up//UfCs8VqNSy19o/3W4VmEISy/4wOVIJGBbOPxSy6lW19IHL/Kb8wU2eAELWbVZPKrfG+ze5uOrzGsIxZ+4j6PM31KQCAf+wbWecQkn6Txg0gOgUhjCrGfg2gsfqU1XAsHh/XwGUMCcnY3oEoH664lMjxLp8wbqEujUzvMgOGLjmkSuFKaieo3c/rdtbwzsTtrtdQDJ0hd6LRPxE1Y0i4qb1jMO8zXhLP9JaPImNjdzBKWRmlUW0nq9aiP7q8FLdYT9TY8PjA5jU61M/YYLxlQPedsBdK5JnBobzy5SoTCpVtvTx8RyKpu1wgKulwGbmG0FmtxF3yHERwLW8ATx2U/VM41g4lrKg="
+  "notes": "Das neue Plugin Social Feed zeigt Beiträge und Profil-Kopf von Instagram-Profilen auf der Website. Content-Typen können Einträge live von einer externen API anzeigen, und Listen mit „Mehr laden“ können auf der ersten Seite mehr Einträge zeigen als auf den folgenden. Dazu kommen zahlreiche Fehlerbehebungen aus einer Prüfung des gesamten Codes, unter anderem beim Speichern, bei Uploads, beim Spamschutz der Formulare und bei der Login-Sperre.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.5.0.zip",
+  "sha256": "92c55419a4bf44cf3362fcdbd52071debc83f8fb4d0fa898cfbb8e6e04c382da",
+  "opensslSignature": "VyaPKrRP5lx+mUmSbF+upNlOVz92GPuVffLCTa5dv7HOh7cxEOs32vo03UcIW3WG17Bw4mFVK56CkReDhn+3zRzaHflYA5oEpIRbohIBigVGAtHdtgDXs4qgs0xmbjFM2Aclf0rL49y4bHpO7HMJe6aXhxdKWdNnopDVl90B+HrLqJGEqYZvhvc8JbUTIBCy/e5jLoAd52wj2FfLKhkJQKOMtUfSh+gPe6sd3OTxGVkj0wmeFpolYJD+QRcpFB0Beou983YW0T+PGB7lPu9DLdsEI3uLZ405f7s6YMYCkZvPsLglOPrJAmWTjTd3WNkcoLKTnLdy+p7bBo67wjb2pDBH0t/ZtPKgpKFj0063C56rOsD7hIKSpMd6ADhGztLM2SZf153igklFJLlpDQiI6GzKAQ0pPRzj3y9O6dP0HnUa4bl53qq55hgbVteJZ6laKwg0akDe8e03NkHy3XFCvzlkdUn+n2KSGeBEJlGPveM1BOaH8pMMS2lHYXTgbRwHK8+UwPgp4NMwu4aQqMLsSJJNPDYj+1KEB9RaZcOOYBUA+pFNmhN2/efelnGrQQbEU45qD6WHWyon7LgOqCToHCjiandKj3rgQz3fwssD1eSaBlZN/sOCuNGyGPtV7NXaT3LA2iueNUN6lHXvqycDbOq7KCyMgLzTtQRIWe5RPw0="
 }
