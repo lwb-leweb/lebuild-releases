@@ -1,10 +1,10 @@
 {
-  "version": "1.6.0",
-  "tag": "v1.6.0",
+  "version": "1.7.0",
+  "tag": "v1.7.0",
   "requiresConfirmation": false,
   "minPhp": "8.2",
-  "notes": "Die Liste der Plugins einer Website ist einfacher aufgebaut: je Plugin eine Zeile mit seinem Zustand und seinen Tabellen. Ausgeschaltete Plugins bleiben bis zum Deinstallieren sichtbar. Dazu werden hohe Zahlen im Social Feed gekürzt angezeigt (3,1K).",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.6.0.zip",
-  "sha256": "5781c3a0ea4dc1b8a104b5e4e7116cd42ce429fe896dbabf2c892098ffe24aa7",
-  "opensslSignature": "EqlNd2FlfBtTgR7wfBMCUZJ9sETdFqDMfJxIKW5ZfP+GKrnGWVJCgwAsqlj6H8iUcL2xiKlizZOdPxIyhyePNlb1VebH+YyxxCnChCB91qXF8OxkiJIePk9IhTMYS5AO9klJoMsGIMJx60TBd7hrBTN45iiiLp46O7CQfsNb+tX4OaMt6VH2jq0p8ybbx/kBXSzhRsYW587hwEL/tiw3vvSbSh6VldI4AB/nzPO4FCktSFEu7jl+3S+U9PdhFAf190LoP4xiKIw9olqxtsDSVdHD6iAiHTRlH+HFXW78l2YqzN/DKealT7NzwO/DCzF5WIZIedjiOZfpsMFnGjlhEhvKtUmDhyUM4juO83VyI9vAKcm97NKAUw1JVMFhdM2K59SoAQa8Tokrt23emIb+LuySNURVK9Cc1DhGczLkXIer3fdh+76dFLmJmS4uWuUOZwO9lDYCn2jWO97RqLnwk2JpvlXM0ejj/RIAL7moiNrhIi4RQLwYClr+x/k2IG1HXN1aR/G6AxyCMb2yrmPCP3JCb+kA+dIFyk06RX422/sRaq+6s1CmQ7ETBTQTMsO+AFTViULHeUwQiBRIBHNSYmrlj38EN+8enqSS2Sx05QfkozE5wYaSIh9suDvTouoyd61RONng9NEoK8PYexriMrql3/vdQCLmFVEfEcmt6G4="
+  "notes": "Der PDF Viewer öffnet Zeitungen und Broschüren auf Wunsch in einem großen Fenster über der Seite, mit Download, Teilen und Ladeanzeige. Titelbilder entstehen automatisch aus der ersten Seite des PDFs, Seiten mit Ausgaben laden dadurch deutlich schneller, und das Formular zeigt das Bild im leeren Feld „Titelbild“ an.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.7.0.zip",
+  "sha256": "0c4ddfaa55ec555fee9de3540053f0bf6d4de5bb4b49b530c19d32da80e2a8fd",
+  "opensslSignature": "ly9P1/ydTMMe3ME08Fwm9a8n6/2YKCkvsHKAUdcs+QJRnJ04H5ZHPQ6T3GJ6AVuf7qkHTskHy6jVoF6CBF5jaqZV4Lf6NsNBjW3zpKUXYgPkO7c1l19GoED9WM38N8fFbV2RiCmif3CaPGmU6BdjmB2py49EdVbYVFviiWSb8NcM9QN6e8zZxQ4qlUw+GycoZdPzfM42l/3HiBt2xGoHX+o62yRrRU8L0LqjQnG0NLAbWFXILiXiUPD/kTkEaBvAofQhRiBqC2K2OkE8Qq/nWr8TPVA/o35B5jn7SCpmRLmyX8Q8BLZ8mRWwvp6hnwBQajUkhmwKQ1Cj9e1E8RyDxICYNzz/hEX98HLsZxbOOs0WNDzqUxRN7r2ou17dd3TplZJGIqomLK1tTzSC2crit8HahAWq0Nv1fLF5wZp+X48q4kyP5U5QgPGJ17zFJeJcfLXzJITMmKj2FqU9bzfyW9+WdbUjIciJ0U3gdAehJFk3Icf8QLV4kX+ZE8604wOCtvvREr8M8Y7aXlvuAJ11wyoxp/pIO0WwT0NpHJnLf8V8p4kgWQbylKKwdVQtF8dBzOjYSQG5WBBmflQYKRwIqVU7drHa1JB5qkhxS/d9n/+OFZ03/HyhRM2kToyJzFFxG46JrNZyY6bGBq0DxjQnAru2lWfo9aipkor8wMkER0s="
 }
