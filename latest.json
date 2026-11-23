@@ -1,10 +1,10 @@
 {
-  "version": "1.7.0",
-  "tag": "v1.7.0",
+  "version": "1.8.0",
+  "tag": "v1.8.0",
   "requiresConfirmation": false,
   "minPhp": "8.2",
-  "notes": "Der PDF Viewer öffnet Zeitungen und Broschüren auf Wunsch in einem großen Fenster über der Seite, mit Download, Teilen und Ladeanzeige. Titelbilder entstehen automatisch aus der ersten Seite des PDFs, Seiten mit Ausgaben laden dadurch deutlich schneller, und das Formular zeigt das Bild im leeren Feld „Titelbild“ an.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.7.0.zip",
-  "sha256": "0c4ddfaa55ec555fee9de3540053f0bf6d4de5bb4b49b530c19d32da80e2a8fd",
-  "opensslSignature": "ly9P1/ydTMMe3ME08Fwm9a8n6/2YKCkvsHKAUdcs+QJRnJ04H5ZHPQ6T3GJ6AVuf7qkHTskHy6jVoF6CBF5jaqZV4Lf6NsNBjW3zpKUXYgPkO7c1l19GoED9WM38N8fFbV2RiCmif3CaPGmU6BdjmB2py49EdVbYVFviiWSb8NcM9QN6e8zZxQ4qlUw+GycoZdPzfM42l/3HiBt2xGoHX+o62yRrRU8L0LqjQnG0NLAbWFXILiXiUPD/kTkEaBvAofQhRiBqC2K2OkE8Qq/nWr8TPVA/o35B5jn7SCpmRLmyX8Q8BLZ8mRWwvp6hnwBQajUkhmwKQ1Cj9e1E8RyDxICYNzz/hEX98HLsZxbOOs0WNDzqUxRN7r2ou17dd3TplZJGIqomLK1tTzSC2crit8HahAWq0Nv1fLF5wZp+X48q4kyP5U5QgPGJ17zFJeJcfLXzJITMmKj2FqU9bzfyW9+WdbUjIciJ0U3gdAehJFk3Icf8QLV4kX+ZE8604wOCtvvREr8M8Y7aXlvuAJ11wyoxp/pIO0WwT0NpHJnLf8V8p4kgWQbylKKwdVQtF8dBzOjYSQG5WBBmflQYKRwIqVU7drHa1JB5qkhxS/d9n/+OFZ03/HyhRM2kToyJzFFxG46JrNZyY6bGBq0DxjQnAru2lWfo9aipkor8wMkER0s="
+  "notes": "Galerien sind jetzt überall einheitlich: Vier Layouts stehen zur Wahl (Gleich groß, Eigene Größe, Erstes groß, Bento), jede Zeile füllt die Breite, am Handy stehen die Fotos untereinander, und ein Klick öffnet ein Foto groß zum Durchblättern. Das Bildfeld zeigt den gewählten Ausschnitt live für Desktop, Tablet und Handy. Der Social Feed speichert seine Bilder als WebP und lädt dadurch schneller.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.8.0.zip",
+  "sha256": "c6a324095f3b86a83043ee5a57cc3bc7909798dbb5cef2fa307372b8dbdcd34e",
+  "opensslSignature": "WNNYzMlM3YOK/GZzLtZtEr5exChN2oLxc53MveIKsd0Yc3iNkU0EtmR8QRfQuB3ljUw/jqXAD/LwDdhF8aDKbjwWQeF/zGmTow7bQ9Ckjft0KUARNnkxJNgnmUFRKwpCiaau9AVUCqayuelf37RxtG7oWuV8/IoBqTlnmDWQBoKsXK3mpGp18ntvb0YAOAGLTE6NO/B5LjghpPHoSKJSITqm7/xDnozf+GySPljc5h6S1Z75z8ABvNIKpM75IjSDM2nVUz2BCUrY2QvY+2QiQUyaHsT7Z47GLEzRZo0yeYYPp2dyGoVKU2i2VdCNRtSlkH6NhvpVwuRtDgS4IIaJ8dVU8d7zs9T1IUrMMVl/2VJFFm8ktXsVPJQpIu5tJrvXkbLuxqMatIUAyO34aCsrnuD/R/bp+DOcGgv8TUbp3pmLNXFU2ygLFdJhOrGutiFH0ViZTwGK/W4Nw++Jar0GZMfk+tjNwj9pDVfoe1LRo2k/fJNjI6DxFo7MSbPxs/QojGaTCCZ2urXQuX9BjtL1l51dkXicwBQnTyvn2B6jgcOZeB7SLHYt+CzD3lHI/QFmGDy9MLEHPAYGamTh4gVsUr/ltcZYK28FddA6dqv/q3iEjbouCrkbUH2M/1CNR6p8JB8GthZqciIjP+QgnBRtioshbWlRr3iVo9td7lqBNkw="
 }
