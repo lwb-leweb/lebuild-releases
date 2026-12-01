@@ -1,10 +1,10 @@
 {
-  "version": "1.10.0",
-  "tag": "v1.10.0",
+  "version": "1.11.0",
+  "tag": "v1.11.0",
   "requiresConfirmation": false,
   "minPhp": "8.2",
-  "notes": "Der Social Feed kann seine Beiträge wahlweise von einer zentralen API beziehen statt selbst bei Meta. Ist in der Einstellung eine API eingetragen, zeigt die Verwaltung, woher die Beiträge kommen und den Stand je Profil; ohne Eintrag bleibt alles wie bisher.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.10.0.zip",
-  "sha256": "c4a033f29c4979c3a6f4f207d04d616bb8681d47a7facb778185e60feba4f247",
-  "opensslSignature": "OwP4tK9xVmKAWLrPo8JpSBbRgfpnposofO7dxdnwKPskYuZb3IIU3oS3mLGw5l88MVCDwwbqbFmPf2N7o4daaHLVXXNR+0mUddnSOB01zFwfG39wRurk4kkkWmEozjCASCECSq5zbbKmcFA0hij9X1wJI1FzuYV9ObR2bh8NEOV2u3fMLbvgXVC9L91l3kDVAv9SsrYp+rLh0ztEsvk0bHJFsdHTMraCXAbaiAhC9rBJMOHs80Oi6dTZVN8dqmJNkDlchf3hxLoPHqGI78sIsOaOtPSDOJ6kMIKjcWR4XA14MV4iL4RKhIR7MxbM6wXxZcu0V853BKKGirgzVwL2ZGyfJpsfu/kUKDDtBn3pcYm3bhroBhFRFDmZUC5i7UkfwpvCzbVak4xLrEWRWEbYRnzdsYZrnO/l3V5ILl/m0LNGQc4UDMNvvx70tp0SNM5VEgHr6ZEn8MRNmF9GSmh62xuHfcg++kmjoJW1vhFbBBLeEi29graUoM6B7UCokge1Uv58Pd+c++nopzHP9DZgKOfxgL3q6NjnBHIz5fsT42LoNvYoBArFwc0rjoofnghv5yZJnSwIrXG3/EXWO6zLQBu+adPxM5WFByZteQ6uJjSVljXGbqgMFoxdB4JWhHvLbc3rEk+IxCSaf5n4W608a3X8Mey9OY2azahQ+RhrYfg="
+  "notes": "Neuer Block „Video“ für Einträge: Ein Link zu YouTube oder Vimeo genügt, das Video erscheint eingebettet (YouTube ohne Cookies, Vimeo ohne Tracking) und wird vom Cookie-Banner bis zur Zustimmung blockiert. Außerdem können eigene Seiten von Einträgen (z. B. Projekt- oder Blogseiten) jetzt andere Einträge anzeigen, etwa die Neuigkeiten eines Projekts.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.11.0.zip",
+  "sha256": "3b2a0c2ed4c76b03fd623fdf2c7a907a1dfcf0a7e2a873c0f940855ec26fb8e4",
+  "opensslSignature": "mj23NCuNg3C43A0DKLo9R0eEgMSSheRF/7e8ZyHcmKaeXOf0zj+ctvTHVz7wCfTuNvn6TcbmZr7syUJIso4CGWWSkN0YQGytFUjNRfUqEMPR3JNnXNJrQA8+GwAXvb4UkSndGc1mA+q9cs9aJjUoJAz+d/pVqrdwS6q32sg68cCY89ZPkNK4AiL/T1VLcoHR6xRUYuY8KzjLixzv/ACb+ls6EPRxkmkAc6dUyHE3GIFH3mTwKwbL26CGS/+jKkp9bk/jdZOoSHzLIKhKRswi37wbJsCb2KvmQiGptlxcSI6TDMiGmxUuvm7CB25tlf3GZ5OBnwOns5Q3IIRDGWUBOWGHo2ZXHwO/JJjSEqdtBDZv2SmVL3naKFeucc4tcaSQ5EushceRIGhzruFnttiyoVRqFNqZApop/eIk5Ad1d7Bi/gGlrg+/QtvAq8s3TP594wuV/UcvrLUCekUcJQo4VpHs4+c4UpFhk2xcbWyapbq/dXGbQTrq8Pu8eRImlR56IaSxfvBpWQ4MpnbrltQomk0M00NpLaE287DhfIzJBUWbC/YtQuyOpwR+YBCzehAelRqoMBWLq5GUo6KGUpkUrBO/2pMQgkqg4rACDs58tKQEdqDM+6N6jIhWfxJZlYMNMEYCk80anCqhOFm7n881D/3yBaN/kDLP5xwiff6CPvc="
 }
