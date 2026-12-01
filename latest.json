@@ -1,10 +1,10 @@
 {
-  "version": "1.9.0",
-  "tag": "v1.9.0",
+  "version": "1.10.0",
+  "tag": "v1.10.0",
   "requiresConfirmation": false,
   "minPhp": "8.2",
-  "notes": "Die Formulare im Seiten-Editor sind neu gestaltet: Felder sind größer und übersichtlicher, die Bezeichnung steht auf dem Rand, Hinweise wie „Leer: sofort“ stehen unter dem Feld. Bei Beiträgen liegen Texte und Inhalt links, Bild, Datum und Kategorie rechts in einer eigenen Spalte. Die Galerie zeigt ihre Layouts in einer Zeile, und auch PDF-Feld und Fotoliste folgen dem neuen Stil.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.9.0.zip",
-  "sha256": "1fc461d92300a270b4252badfd71592b70b7c319322e9b3e8f84a1d6a3fcaa11",
-  "opensslSignature": "II86yQhyd0f7W4slqEwn0Cu7/iuQ/8QZ1oGpMRzXmEKe5rTubj206/fo3L6bMvfY6qMS68QMMEHUmM/pKyRLMXUrUeZdPluYj3Lou5dSc50s3GqQz0y38eo3mOVsqv3qZKieJNHStoOOLPULHufP8SnubCMPmw3ouA8xO1CzW28ef/Wkq2ZdHKXXfN0ZNkVJPD6VLQ4VFMslyr5qeBNK7lbTMst1LgRiz3hbzn26uhYf+wA/BhJpHAQYxhxwVkTZ1r2+jWvt5qrS5RM0LTWkUpjW3IvF3lSk31/G26vEQymFDkL/6daNNfRzuw+bR2KY7Lr+9hfDPrTEdyCOvsGplmT/odGpSOOZnj6Gn8CkpfN9BeVrdRicag/Pb0aKTwfUCPmkhpohMl53kP/XfS0aUXkeUYRIyXeoTKeDzIGIdQVe7zvtjXONbhQ6fjFv64WFDHTT+/vWTLDWJ3jJc2ltznJckxLilSN5Vg52LI93mxd2uKBvS9sH0bqrhugcEFVL6G1qzrM6uVnQtY7qwswYeQxKRG3ATxyBztMFWQp0HkZLtzyVfV2t8rlO9vCCpAobIwnzfs//L+0w2CkICxY5kXmfvaJ6LF9F+xiuLHhEioO1VBElLZFGd1sV0fVSYFAhpTnUvuxa4N4/XBAPz2c7VoHzzxPG1TmNrkBq69/widw="
+  "notes": "Der Social Feed kann seine Beiträge wahlweise von einer zentralen API beziehen statt selbst bei Meta. Ist in der Einstellung eine API eingetragen, zeigt die Verwaltung, woher die Beiträge kommen und den Stand je Profil; ohne Eintrag bleibt alles wie bisher.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.10.0.zip",
+  "sha256": "c4a033f29c4979c3a6f4f207d04d616bb8681d47a7facb778185e60feba4f247",
+  "opensslSignature": "OwP4tK9xVmKAWLrPo8JpSBbRgfpnposofO7dxdnwKPskYuZb3IIU3oS3mLGw5l88MVCDwwbqbFmPf2N7o4daaHLVXXNR+0mUddnSOB01zFwfG39wRurk4kkkWmEozjCASCECSq5zbbKmcFA0hij9X1wJI1FzuYV9ObR2bh8NEOV2u3fMLbvgXVC9L91l3kDVAv9SsrYp+rLh0ztEsvk0bHJFsdHTMraCXAbaiAhC9rBJMOHs80Oi6dTZVN8dqmJNkDlchf3hxLoPHqGI78sIsOaOtPSDOJ6kMIKjcWR4XA14MV4iL4RKhIR7MxbM6wXxZcu0V853BKKGirgzVwL2ZGyfJpsfu/kUKDDtBn3pcYm3bhroBhFRFDmZUC5i7UkfwpvCzbVak4xLrEWRWEbYRnzdsYZrnO/l3V5ILl/m0LNGQc4UDMNvvx70tp0SNM5VEgHr6ZEn8MRNmF9GSmh62xuHfcg++kmjoJW1vhFbBBLeEi29graUoM6B7UCokge1Uv58Pd+c++nopzHP9DZgKOfxgL3q6NjnBHIz5fsT42LoNvYoBArFwc0rjoofnghv5yZJnSwIrXG3/EXWO6zLQBu+adPxM5WFByZteQ6uJjSVljXGbqgMFoxdB4JWhHvLbc3rEk+IxCSaf5n4W608a3X8Mey9OY2azahQ+RhrYfg="
 }
