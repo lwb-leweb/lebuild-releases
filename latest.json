@@ -1,10 +1,10 @@
 {
-  "version": "1.15.1",
-  "tag": "v1.15.1",
+  "version": "1.15.2",
+  "tag": "v1.15.2",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "Auf Servern mit mehreren Websites liefert Caddy Fotos, PDFs, Videos, Uploads und Plugin-Dateien jetzt selbst aus, statt jede Datei durch PHP zu schicken. Wer große Dateien absichtlich langsam lädt, kann damit nicht mehr alle Websites des Servers blockieren. Für Einzelinstallationen ändert sich nichts.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.15.1.zip",
-  "sha256": "07b58eca367385e845496ef13502d97506b1ca36f747a051fa24ea4f96bd641a",
-  "opensslSignature": "EDwRxXNN+++HUdhDg5KES0NKjpWsgJ7CV8Z4Xo/Xvo9MN7XKMBXyA91T97thtwpOUcc1fjCvqPBa53+FQptgG0TXGOuJ59UkYl09ODIt0hn+0aoERHmHR12pLXEoKWNQlMxHshZtbnFohn2y8r/Y4Urgj5ZKq87s+b7muwpnjlnDA1i4L4dDwffOwfc9ZjvxWlqkh3E310D8SX5gPKo3Ow6k/PA1J/CP2RjfRNn62Aov8Kzl8LR+C9FKGPQPDY27aembimPEdPTAVlojQOQQtzt+Qxwyp5cD9KgraZ8fVzSteS+gEcT5JSCXIIsPigLLtgJ+ykaoyhX22Z74r0YRhXqpyCUxZ1Pd0fq6ZqDAQL2F8ghqrG/loQ1mwU7ansjwTixvg+SWhlixMKoORJdeFXImpjHQ7WzUM8zVKQKGIiDHhWc7GJzQhhUpO2fei+e68OlsiOu+0apUbMK0oxmZ4Z46OyXP/2i1eJRcoErePvIitcaADi50+rStYgY4IaBiRTUKAKsFMW/k/TJKvCxElajPWtNI1T+o8k6TdkCYUmsFv7FLs9IQ5pileYVfF9AkcfcBbXmO7PWJYkRYgtKog9uuuF4uEEndt5R+tmryerpAXn9IRAVSTUe/O6XeEZQ4aXClM1RVQZ7KOpNGJraIeHgbVC4z1bdcHWUaFpU0RkI="
+  "notes": "Server mit mehreren Websites in Docker bekommen 16 statt 8 PHP-Worker und 3 GB statt 2 GB Speicher: Das Laden der Verwaltung belegt nicht mehr kurz alle Worker. Für Einzelinstallationen ändert sich nichts.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.15.2.zip",
+  "sha256": "498f2cd2a4e6711935b9aaea4678ca7530b5ed3701488004bc4b471caa1efe41",
+  "opensslSignature": "J75Ntgy/6NZRfXoa83vEjdtOM8jr4SLYPK5GPE4/GUrbVA/ION9Sq40VxTaly6JX7dZDMlNFKGvADVpUs0TElv5GAHmaomZ2+Esd/c86XkO0TlbCJ7EeQ7CQtreWrBXUs4uJPJih9WwRLhk5nehqfScTlG4obZZlk+noe9N+UGzJSxv2VINQNn52sWiAxvYIL5jif//AZCWp8cbtHE4B2J6xnq0lHFjGCuPZF7pXfJkcP4jy9Re0Bb+idMBiTrj36hxdU+PNj4/4m4JYT1lr5Zn+GAYwyUNvJu8fw+OqgYxu7bYGyn0pVc/p7dda6XMBDsltKCxrhajQrIwgkc7kpVCVogC6FscKN4CCewHEOFlYisWT5VLYs04GOeL4quLNm7+g2JPFlZcG07fZHGwgh/n+vMgszlCPwVmHXw100W69Qf/Ew9IhIw6bmMOgoAsBtPXmrRD+UGEqMJKqoGiYQ0JWCdE8oxmzrGQgMSFBaB6e/j7z3p7wwIqvd3m9ZigGdzRlRF2WJfrQtMK85Lh4m1sseylK96qU/nX0NySmP0ofxt3EknWwBW4Cok8OZSCv6xuvy4JRYs5UO3g8an1vqtYvX4xMakeo2+2rId/1TJRVeL/Vcq1Qa4zyS6AdAGycnmvk5coL5y0WTzKcnmATL/MnKx14qQ7rct0KGnTvm6k="
 }
