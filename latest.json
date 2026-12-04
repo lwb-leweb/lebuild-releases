@@ -1,10 +1,10 @@
 {
-  "version": "1.13.1",
-  "tag": "v1.13.1",
+  "version": "1.14.0",
+  "tag": "v1.14.0",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "Fehlerbehebung: Der Ordner für Zwischenspeicher und Anmeldungen entsteht mit den richtigen Rechten. Auf Servern mit mehreren Websites bekommt ein zu eng angelegter Ordner sie beim nächsten Login, Speichern oder Import zurück, und der Lauf von Social Post findet die Domain jeder Website zuverlässig bzw. meldet es, wenn er sie nicht lesen kann.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.13.1.zip",
-  "sha256": "1c5a61a31ea60f53a6ed6576be74aa4271a6fc6a1ea06152a6f68d4272589617",
-  "opensslSignature": "sNh4bkeWMMWVhTSieCT5PTLTMoFeNRsSGCix9G5fl9YRZhCrwMeygvglRTuDFTLVAX32XZ37JezipKOe/spU/Vfpdfhu4bHrbZ0oU1fo1iji5v8mRKTgCMX2UvlIjSfUkWFSZP5KwAwGctmheEMHHKWBm+SzcNNNqK/G5vy++hmBKcpmrLchnYqX0xSlrKNifB3PamQPV681UaGwRE9jPWYOkae9sdG0KWrA5syDWbUCsZ0hvNUZK4vkgC6Zw+SA5FC60gtePjmWfzMQsxptYem7PQjeMyAzvxnug9Rx6wnmnPawZMq9yMuB1G91EkMGuOxKhp0r3T2mEY/Gvsu8p059wEFMdI/8CYExI8oDxxIgZSXDluK5y6GOaQ9I+QHXL8wbEjD0XW44O9ehkxK2zqTA3O/xqaQxRRm+AVskbq6nK7r/fNzoM+y1j0ty0GDFmIcyHWWX+83w7VRHMjL+i6VyI109mAm422lEyx8ZlcWh+zgrOIUGnLFSIx7PIA1zEZ12hlxI3vTXx8PFgph3P/h5/czhPmD2l8tLDenvpfkblPSst+r+G8w4J8b4WQtSqHn0M9cmE+mF2NU8LZJFN+07+Kd6IsHUAtzWfmPyOJXYEFXd0H5hXn4LtmnLzbAVH0WZxM1N9Apr9WJJG68hUll+MN46UI8/j2V/b+QBO4w="
+  "notes": "Social Post wird jetzt direkt im Live-Editor verbunden: Unter „Mehr › Social Media“ verbinden, prüfen und trennen alle Angemeldeten Facebook und Instagram, auch ohne Zugang zur Verwaltung. Steht „Neu verbinden“ an oder läuft der Datenzugriff ab, weisen ein Punkt am Menü und ein Hinweis darauf hin, und das Blog-Formular zeigt dafür einen Knopf. Die Ansicht in der Verwaltung entfällt.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.14.0.zip",
+  "sha256": "fe9b67cd7aa41e5523fea605dc78e64a066c53a6c9764d4634c3253a0558a6a3",
+  "opensslSignature": "rSeMNg8vWYHaq4s/PEGr3wKN4uSDn7uReRdRDGJadBAMgCIK0Jg6xqgbOggKEkEdZulvDfvX0thW5aPaQCRWUpbdO9gvVi5iUtGQDIbXpsFSMVbX5qFYufLNKQ25+4io8yZaNePpbiBbc5rUgJSGz+5gow5QDAKRQ/f5cfZtgGntzFzMEvv9uNucrpw07+kwY8TwNZPIDlZcg0OKz9gPMrGKtDjXdIL+ln7dQ/ILTbvsaXb+NoCyMVYZ+bf9//7rm+8FT4o2Pg+AZqsZYZRHw5e3youbB6hECoPUeJvhxfbtWNIE5f6Wd6+3LNZsmoXAHqRDlA1djijRN1sS9s5GDyZzKRB3aCTq3kXZcOJDkYF+jWhj3Bm5qfaNh9b2iMLgma9Ylxhu6A4P/PICHqncrV6x5jR9bBPerBbSNoHrCfqWOtPRAZpZfJDeFb1GQJI1p9uHmfRwMuHRi/DYhSk3/9QSztFo112ixr1uGl63/ALgrKSGOz7iTcDLZL7iu5j73Luv0FQK6PvFWTWAMK8STPDsKpTbYp3KfOarPWk1zXcilicPhn4uGSsq0wq47gwfHGbQUmYCRuw2VBMC2H/QVRgjw2yfRV4DiLZwP3uqvQX2jN6LZIpgyu6ysl1waAn5IvsMyiYZzMpTODOj+3voqeknPPfsG8ZoE0Wa6bcNeVk="
 }
