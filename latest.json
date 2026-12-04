@@ -1,10 +1,10 @@
 {
-  "version": "1.13.0",
-  "tag": "v1.13.0",
+  "version": "1.13.1",
+  "tag": "v1.13.1",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "Neues Plugin Social Post: Blog-Beiträge lassen sich beim Speichern zum Teilen auf der Facebook-Seite und dem Instagram-Konto vormerken und werden geteilt, sobald sie online sind, mit Titelbild und auf Wunsch der Galerie, nie doppelt. Die Verbindung mit Facebook entsteht mit einem Klick in der Verwaltung, bei mehreren Seiten wählt man eine aus; rechtzeitig vor Ablauf des Datenzugriffs nach rund 90 Tagen bittet die Verwaltung ums neue Verbinden. Das Plugin ist nicht von selbst aktiv. Content-Typen mit eigener Seite lassen sich dafür zum Teilen freigeben.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.13.0.zip",
-  "sha256": "8bb93301e114c2e10361effb2d35e31f0f0945f9755b24b8952dc8ecc94ed596",
-  "opensslSignature": "qyI5r+zvELVINpCiksH06V0fLJFi1qnVuBQAKf+tNojfYGznIgcKvrqrrZ2xyh+aX4hfrKsBMmj7snktMFrbQB8SwLwT9da3D9TpJVN/KC+5HOdeBx0iNjHXSzmICNHNpaQdi998PKitdC3eqjPd9NvdiWWh3AM0F0gjWJZCceKf2wUB+UUNDTPmKVI+4Jh9e5ljoC2MON3kaMcWijWNjqF/aG5bNli9kd7GPypCTsJ3cnlPr3Q4Ss4a/I9yA+2qKeTkgHrVZLy5vbG18YTUfMN60gHMkPMBDl3tADvMFNn2X8F8hOO9B8yY2EqIT3Oi5URXmCPb3z0YihKa3qXlP4sepBN0jusMlFCe12Sl6jA0wLHhvjAjI7Yw2VWVqPu00g75fORgX8k1iQKsAxHUI2GJaeFQxNZG7wqKIz4fo/r64YBoSCx7i+FME2I9ntZqLs2QWP4bsK07+nRgQ3VF3cgpcYyQ9ufS0QEOxXhW0Hh7Xl+G6DyrMd7fIF2WM9uwhq3XSf0LTBO/X5luU56Gvdzw6XeExZfzHJ+H9+DKoj4WdCnJLpzw6uST/CrXwdB/WkEdgHVwGy0H/2wr3Q16QRDmtm+AVvhieISKU0vdRgOiT50LNBIuvy6ZniLjtts4by+9mHZWEUL62h62z1luzPh+Ql7iY7KL/8hklb3SyQs="
+  "notes": "Fehlerbehebung: Der Ordner für Zwischenspeicher und Anmeldungen entsteht mit den richtigen Rechten. Auf Servern mit mehreren Websites bekommt ein zu eng angelegter Ordner sie beim nächsten Login, Speichern oder Import zurück, und der Lauf von Social Post findet die Domain jeder Website zuverlässig bzw. meldet es, wenn er sie nicht lesen kann.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.13.1.zip",
+  "sha256": "1c5a61a31ea60f53a6ed6576be74aa4271a6fc6a1ea06152a6f68d4272589617",
+  "opensslSignature": "sNh4bkeWMMWVhTSieCT5PTLTMoFeNRsSGCix9G5fl9YRZhCrwMeygvglRTuDFTLVAX32XZ37JezipKOe/spU/Vfpdfhu4bHrbZ0oU1fo1iji5v8mRKTgCMX2UvlIjSfUkWFSZP5KwAwGctmheEMHHKWBm+SzcNNNqK/G5vy++hmBKcpmrLchnYqX0xSlrKNifB3PamQPV681UaGwRE9jPWYOkae9sdG0KWrA5syDWbUCsZ0hvNUZK4vkgC6Zw+SA5FC60gtePjmWfzMQsxptYem7PQjeMyAzvxnug9Rx6wnmnPawZMq9yMuB1G91EkMGuOxKhp0r3T2mEY/Gvsu8p059wEFMdI/8CYExI8oDxxIgZSXDluK5y6GOaQ9I+QHXL8wbEjD0XW44O9ehkxK2zqTA3O/xqaQxRRm+AVskbq6nK7r/fNzoM+y1j0ty0GDFmIcyHWWX+83w7VRHMjL+i6VyI109mAm422lEyx8ZlcWh+zgrOIUGnLFSIx7PIA1zEZ12hlxI3vTXx8PFgph3P/h5/czhPmD2l8tLDenvpfkblPSst+r+G8w4J8b4WQtSqHn0M9cmE+mF2NU8LZJFN+07+Kd6IsHUAtzWfmPyOJXYEFXd0H5hXn4LtmnLzbAVH0WZxM1N9Apr9WJJG68hUll+MN46UI8/j2V/b+QBO4w="
 }
