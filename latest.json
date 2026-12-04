@@ -1,10 +1,10 @@
 {
-  "version": "1.14.0",
-  "tag": "v1.14.0",
+  "version": "1.15.1",
+  "tag": "v1.15.1",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "Social Post wird jetzt direkt im Live-Editor verbunden: Unter „Mehr › Social Media“ verbinden, prüfen und trennen alle Angemeldeten Facebook und Instagram, auch ohne Zugang zur Verwaltung. Steht „Neu verbinden“ an oder läuft der Datenzugriff ab, weisen ein Punkt am Menü und ein Hinweis darauf hin, und das Blog-Formular zeigt dafür einen Knopf. Die Ansicht in der Verwaltung entfällt.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.14.0.zip",
-  "sha256": "fe9b67cd7aa41e5523fea605dc78e64a066c53a6c9764d4634c3253a0558a6a3",
-  "opensslSignature": "rSeMNg8vWYHaq4s/PEGr3wKN4uSDn7uReRdRDGJadBAMgCIK0Jg6xqgbOggKEkEdZulvDfvX0thW5aPaQCRWUpbdO9gvVi5iUtGQDIbXpsFSMVbX5qFYufLNKQ25+4io8yZaNePpbiBbc5rUgJSGz+5gow5QDAKRQ/f5cfZtgGntzFzMEvv9uNucrpw07+kwY8TwNZPIDlZcg0OKz9gPMrGKtDjXdIL+ln7dQ/ILTbvsaXb+NoCyMVYZ+bf9//7rm+8FT4o2Pg+AZqsZYZRHw5e3youbB6hECoPUeJvhxfbtWNIE5f6Wd6+3LNZsmoXAHqRDlA1djijRN1sS9s5GDyZzKRB3aCTq3kXZcOJDkYF+jWhj3Bm5qfaNh9b2iMLgma9Ylxhu6A4P/PICHqncrV6x5jR9bBPerBbSNoHrCfqWOtPRAZpZfJDeFb1GQJI1p9uHmfRwMuHRi/DYhSk3/9QSztFo112ixr1uGl63/ALgrKSGOz7iTcDLZL7iu5j73Luv0FQK6PvFWTWAMK8STPDsKpTbYp3KfOarPWk1zXcilicPhn4uGSsq0wq47gwfHGbQUmYCRuw2VBMC2H/QVRgjw2yfRV4DiLZwP3uqvQX2jN6LZIpgyu6ysl1waAn5IvsMyiYZzMpTODOj+3voqeknPPfsG8ZoE0Wa6bcNeVk="
+  "notes": "Auf Servern mit mehreren Websites liefert Caddy Fotos, PDFs, Videos, Uploads und Plugin-Dateien jetzt selbst aus, statt jede Datei durch PHP zu schicken. Wer große Dateien absichtlich langsam lädt, kann damit nicht mehr alle Websites des Servers blockieren. Für Einzelinstallationen ändert sich nichts.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.15.1.zip",
+  "sha256": "07b58eca367385e845496ef13502d97506b1ca36f747a051fa24ea4f96bd641a",
+  "opensslSignature": "EDwRxXNN+++HUdhDg5KES0NKjpWsgJ7CV8Z4Xo/Xvo9MN7XKMBXyA91T97thtwpOUcc1fjCvqPBa53+FQptgG0TXGOuJ59UkYl09ODIt0hn+0aoERHmHR12pLXEoKWNQlMxHshZtbnFohn2y8r/Y4Urgj5ZKq87s+b7muwpnjlnDA1i4L4dDwffOwfc9ZjvxWlqkh3E310D8SX5gPKo3Ow6k/PA1J/CP2RjfRNn62Aov8Kzl8LR+C9FKGPQPDY27aembimPEdPTAVlojQOQQtzt+Qxwyp5cD9KgraZ8fVzSteS+gEcT5JSCXIIsPigLLtgJ+ykaoyhX22Z74r0YRhXqpyCUxZ1Pd0fq6ZqDAQL2F8ghqrG/loQ1mwU7ansjwTixvg+SWhlixMKoORJdeFXImpjHQ7WzUM8zVKQKGIiDHhWc7GJzQhhUpO2fei+e68OlsiOu+0apUbMK0oxmZ4Z46OyXP/2i1eJRcoErePvIitcaADi50+rStYgY4IaBiRTUKAKsFMW/k/TJKvCxElajPWtNI1T+o8k6TdkCYUmsFv7FLs9IQ5pileYVfF9AkcfcBbXmO7PWJYkRYgtKog9uuuF4uEEndt5R+tmryerpAXn9IRAVSTUe/O6XeEZQ4aXClM1RVQZ7KOpNGJraIeHgbVC4z1bdcHWUaFpU0RkI="
 }
