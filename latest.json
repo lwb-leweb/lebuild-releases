@@ -1,10 +1,10 @@
 {
-  "version": "1.15.2",
-  "tag": "v1.15.2",
+  "version": "1.16.0",
+  "tag": "v1.16.0",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "Server mit mehreren Websites in Docker bekommen 16 statt 8 PHP-Worker und 3 GB statt 2 GB Speicher: Das Laden der Verwaltung belegt nicht mehr kurz alle Worker. Für Einzelinstallationen ändert sich nichts.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.15.2.zip",
-  "sha256": "498f2cd2a4e6711935b9aaea4678ca7530b5ed3701488004bc4b471caa1efe41",
-  "opensslSignature": "J75Ntgy/6NZRfXoa83vEjdtOM8jr4SLYPK5GPE4/GUrbVA/ION9Sq40VxTaly6JX7dZDMlNFKGvADVpUs0TElv5GAHmaomZ2+Esd/c86XkO0TlbCJ7EeQ7CQtreWrBXUs4uJPJih9WwRLhk5nehqfScTlG4obZZlk+noe9N+UGzJSxv2VINQNn52sWiAxvYIL5jif//AZCWp8cbtHE4B2J6xnq0lHFjGCuPZF7pXfJkcP4jy9Re0Bb+idMBiTrj36hxdU+PNj4/4m4JYT1lr5Zn+GAYwyUNvJu8fw+OqgYxu7bYGyn0pVc/p7dda6XMBDsltKCxrhajQrIwgkc7kpVCVogC6FscKN4CCewHEOFlYisWT5VLYs04GOeL4quLNm7+g2JPFlZcG07fZHGwgh/n+vMgszlCPwVmHXw100W69Qf/Ew9IhIw6bmMOgoAsBtPXmrRD+UGEqMJKqoGiYQ0JWCdE8oxmzrGQgMSFBaB6e/j7z3p7wwIqvd3m9ZigGdzRlRF2WJfrQtMK85Lh4m1sseylK96qU/nX0NySmP0ofxt3EknWwBW4Cok8OZSCv6xuvy4JRYs5UO3g8an1vqtYvX4xMakeo2+2rId/1TJRVeL/Vcq1Qa4zyS6AdAGycnmvk5coL5y0WTzKcnmATL/MnKx14qQ7rct0KGnTvm6k="
+  "notes": "Eigene Seiten von Einträgen (z. B. Blogbeiträge) tragen im Seitentitel jetzt den Namen der Website aus den Einstellungen („Titel | Name“), und ihr erstes Bild erscheint als Vorschaubild, wenn jemand den Beitrag auf Facebook, WhatsApp und Co. teilt.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.16.0.zip",
+  "sha256": "02bde66db433a13dea246d73d1d750ca0477be07aac520357fa524405afec3bd",
+  "opensslSignature": "qVkzRP1Eqf+Io3uPsGS93I1L7Lt3wuZjIzs8eFeFMnQt+XN/Ez+ZPyUH0AbVq6WkHNvOucPMJ7aN6Zf9o8z0csWsLbbTifH7J3v7WDgnkIlTuFL6m3WNbv4gGj573SpetlmCdCXdlb9rwqWcmlHEUn7xKK8ZmTS/Z/D85gi9U76mBbB8Ex/vTBfTgQqpjBDIlbeOsWjeWpxBMYM0xr3e1R4n6URTHnU5kxz2foqtSX3+4RiOpmLFkGYv1EOcIGmnab/BGLj2/OgTB5G3EOI7bSPpna7f8+F7pzkfm2rOiVyFKNxYXPGYiCv84DkxbCm6qv9jEZEh6VKCLfC7MAzv9pKfZCPD+in+7574BdFHqVb5XFr8HTYKRdO4kNJVSqMYm7RpYewdHDsSMmUAppk820pbWreURmaX/8mDN2BqS4T+iYmH1o3bOdTFBKaX93E6PyuCGt3NBWxVhSaDZcQeGlFbkPtrk7iPK6ZeHaauvsnoNn2rbaH/KTvHGIKs9vixgp27f5k5KDeEU2WsbMwHAC/vKzAgEIuUNTZc9sj+PEWQ8gOULkHoLY0lCNhD3wEG7qmwpTzSXtulmEU2cB2ED2mKBedoE+Jmec0b9xU/v3QeaTu2KeAx19z39SUFy6vZLMb+vi29ht78olkazscCWm2aQ8KtwjOZ3VLXd0S5u3s="
 }
