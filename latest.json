@@ -1,10 +1,10 @@
 {
-  "version": "1.17.0",
-  "tag": "v1.17.0",
+  "version": "1.18.2",
+  "tag": "v1.18.2",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "Jede Seite meldet Google jetzt ihre eine richtige Adresse (canonical), auch wenn sie über einen Facebook-Link mit Zusatz aufgerufen wird, und bringt die Angaben für die Vorschau beim Teilen auf Facebook, WhatsApp und Co. mit (Titel, Beschreibung, Adresse, Name der Website). Lange Titel von Beiträgen erscheinen ohne den angehängten Namen der Website, damit Google sie nicht abschneidet.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.17.0.zip",
-  "sha256": "d45fefc31c6afcb7afae182bfb2bff9e96664093b7041c11df80730fabe6bdaf",
-  "opensslSignature": "BDEBc2iMyvYwb8/G38Ap2zQRPfVL+ZA7n/CpBpDQZ/G2P22pwZjrJaTDZ2nTIqIl+XQ/tv7yuVaQ1H+ZtiGmGYrj6p86cqjK4nWSL4GsQaqpkRhj/OB3Lx1cR8OEzIPn+RM0DVWHKutOhc4fKf1SRd+riwr0FqbuYB5JWzd08/NE/Fpar4v2Blo0KxL39cE4W0PcenstKCaYMCGT8YuxI4Z949t3/QEIt2+HOYAjw2+19THP1NC9fj+wO/eqBNVaF1rQQF3AX1t+fF+i0uByYGPwuiUAx6TxmwWkF0lDxCs+xxEnyZJglMzId01Qdb0AH5Dw2i6YQx3EzBJOuru0/YSt9G49JM1ndhhLq5atVP9h7bYRs6q2dIJCHK8jyDbQXdcG4hpZnjbpeeVLeKIpvBnYJiQOAPcuJ3j/M0TahCsH7dZyvc9fxddj4P5h26hnfZAB/W1s+pChkye138aJOVeKlQQZxk4nvmhgdI7KJQmQQZmAA0EoqHc6FtpRe/u8mdGpzYdui5AivGZTYHi1QdekE8ttziBYcNbZzIBPcWDLzOGZ1ejkI8pPbRI+uccbmlHgzzxtmacvswZOD+GF+1EIgLudEe3TloqO6PCRNEl8a2NYNJyaRjylPFhZ/zPywroQ1+w8wnrsa4vIeFt2Z/fs04o66Djycuqj636SZgA="
+  "notes": "Kunden können ihre Website mit ChatGPT verbinden: Einträge in Listen wie Blog, Team oder Leistungen lesen, neue mit Fotos anlegen und bestehende ändern. Jede Änderung ist zuerst ein Entwurf und geht erst online, wenn der Kunde zustimmt. Der Zugang ist überall ausgeschaltet und wird je Website von LEWEB freigeschaltet.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.18.2.zip",
+  "sha256": "b7fabcc441d5b46cd72a64bba4def6e858ad9c753b2f486497da659205fff6cf",
+  "opensslSignature": "mn2Myn0CNfbBRav8aVjfe7fu5bwG6yAh9RPohltPFJ3m/vdrPLadjxoAOMVRuMVRgVOZ+y5uHfIc4TCBtdwSz1BudfZgDoM3Fah7MhfZ6XFPyrkhJV6ICL8TUW8/WLFHr+DWmSBN1QA8EHDQCz4RlQaEHXBfB/LbxYQKa8igUw2wueioMOcnbskGwgQ2G0Ner2NYKI5QC8lvSEEeYmRR8QWD5rStJiC+WfDrlUGiamGidEj9HwrpdbU1Bq26nAxTuRLBl8r39aXq4DTTAjCidZFVXpqogzJC7ZXbSZcP3W7nNyruG1xwBWXhs5rktKvp45+d5QsPX6BnN8rudOSE/xY6QxslU5anNOesa69nJIRuXxmkw2wB6XGBXuk1U+BhFjYyPhngOgfCQLT0L5sWI+R818V9ZOEuMmygZkRq9OlhSs6Ye8YnNmfnvMkUmMv8JB/V2Ir/0kCXq6I6zTqhURmxAxxEA4qhn4PIOcP0rCu/EdBrPYk75fb7ZxjPC50Rx+cGWAtm2cZrZmmMcG+FmSIdEO+cjGq12+mAjwdORTOZxcJJmwuWYuB7TOF7+bk3kiSMPSqRU/we4EeUm6s1cbbu982FmpisVkcLYmq5hPPG46kyQXK8aIsgDdP6L9GE9cVsRZiQmUVlZLlEbXpq2puBQ/63XtE/wuYhcJ1Yb44="
 }
