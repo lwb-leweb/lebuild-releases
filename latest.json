@@ -1,10 +1,10 @@
 {
-  "version": "1.18.2",
-  "tag": "v1.18.2",
+  "version": "1.18.3",
+  "tag": "v1.18.3",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "Kunden können ihre Website mit ChatGPT verbinden: Einträge in Listen wie Blog, Team oder Leistungen lesen, neue mit Fotos anlegen und bestehende ändern. Jede Änderung ist zuerst ein Entwurf und geht erst online, wenn der Kunde zustimmt. Der Zugang ist überall ausgeschaltet und wird je Website von LEWEB freigeschaltet.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.18.2.zip",
-  "sha256": "b7fabcc441d5b46cd72a64bba4def6e858ad9c753b2f486497da659205fff6cf",
-  "opensslSignature": "mn2Myn0CNfbBRav8aVjfe7fu5bwG6yAh9RPohltPFJ3m/vdrPLadjxoAOMVRuMVRgVOZ+y5uHfIc4TCBtdwSz1BudfZgDoM3Fah7MhfZ6XFPyrkhJV6ICL8TUW8/WLFHr+DWmSBN1QA8EHDQCz4RlQaEHXBfB/LbxYQKa8igUw2wueioMOcnbskGwgQ2G0Ner2NYKI5QC8lvSEEeYmRR8QWD5rStJiC+WfDrlUGiamGidEj9HwrpdbU1Bq26nAxTuRLBl8r39aXq4DTTAjCidZFVXpqogzJC7ZXbSZcP3W7nNyruG1xwBWXhs5rktKvp45+d5QsPX6BnN8rudOSE/xY6QxslU5anNOesa69nJIRuXxmkw2wB6XGBXuk1U+BhFjYyPhngOgfCQLT0L5sWI+R818V9ZOEuMmygZkRq9OlhSs6Ye8YnNmfnvMkUmMv8JB/V2Ir/0kCXq6I6zTqhURmxAxxEA4qhn4PIOcP0rCu/EdBrPYk75fb7ZxjPC50Rx+cGWAtm2cZrZmmMcG+FmSIdEO+cjGq12+mAjwdORTOZxcJJmwuWYuB7TOF7+bk3kiSMPSqRU/we4EeUm6s1cbbu982FmpisVkcLYmq5hPPG46kyQXK8aIsgDdP6L9GE9cVsRZiQmUVlZLlEbXpq2puBQ/63XtE/wuYhcJ1Yb44="
+  "notes": "Mit ChatGPT verbundene Websites: Vor dem Veröffentlichen zeigt ChatGPT jetzt Liste, Art und Titel des Entwurfs statt einer Zufallskennung; die Website veröffentlicht nur, wenn die Angaben zum Entwurf passen.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.18.3.zip",
+  "sha256": "d63b458b89c91052963850db47177bacdb80e1f050d014122e81d64ff60ee0c2",
+  "opensslSignature": "WJOLMC5S1dlCbHilsLU+/R5J/bZAOpOVvvyc0pyJ78kZXWBYCKhBs9eaSOz9Uc41SYbf66qhSyFrkFmxsKnAsuQ6Q2okY57kT1s+Pt3QDky63XJiyw4lZxx2i/AJ4+5Gua+ycqKyyekpCUVtoMh208N2FRc5pEoFXSacrC+0+I/lEHlceYgKs4QwlsIDC/FYjnRLZm770IaRh34ePKud6d5xw+5Pp/lE0VHLoEQdRIEQyRObq8XDIGqHJ25RBcJY9N7OD5XKodY14llBSs7mUDPGMLOInVuXQPZXsxK7lAABtCVBikSVkSqDqYLTcZjMXUeN3Ai9hAX2grIFLQ/MmFXqRkrsssn8vuroR2whF0ZF5QeXLjW52cookUdMSA5KZ78HMbR//VFco2+lnRVFyioljVvJ6PYEyDyk48YiVySMUS0yU3j0Vtdp/ZbT0M7BrIfCqDXWojkfXCtDKsZR0OLusaXZgegXcyokMkKhV7IzjV3CoDLfqZKviaOmM6+dKMNcdjt0ldt8Ypv9WcLHGjCwNtN0HKLC4tKkWDnE3yTwlhT65bzUIk3EIJ2Qj092WWm6rzxIQFTP3ZGENHnEktnxfVqqzv/bAl+6F0Qr1jWA++hRQFvKWY4WCtMaNPJWMlzZy8l1rotSZ2+Uw/m/IbEV978dH3xbnNfFW0YlNs4="
 }
