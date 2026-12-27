@@ -1,10 +1,10 @@
 {
-  "version": "1.18.4",
-  "tag": "v1.18.4",
+  "version": "1.18.5",
+  "tag": "v1.18.5",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "Neues LeBuild-Logo in Anmeldung, Verwaltung, in der Leiste auf der Website und als Symbol im Tab.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.18.4.zip",
-  "sha256": "f76c25f0f8b39285366b0671e4714958994b54bf98b942ca0706533a5fe9a3ec",
-  "opensslSignature": "R3yOxhOLM710/ntEYuQQslO+TD6koRBq26Ac/zq6NDxoLyY7y4JdSC5uV503WqnYzdYg5Mo6cFys8Hm9rG/BvtaxMt7Bbu91RvvKPQtv5L1jX9u+v9zCYncjApKGglJOE8JVCzAM5QFnV224kviplrkl59f2RFf8ai6KBrEPbBmqaKMCeNv0+3I/M2qV8jtJ+cVtZZJ1I0sMKF9lDrG9O7mdcVLxt4W2ODwP0OHf8aOOfPPU7weocSsVy8rbt1LHN55vvSTWBGZtjhYu20VjSMs2I5917iwmkZlX4PVptIWxibJ0xl+eLtFE8OKp+/yaluaB81wWIwh1N3gfDqqGyhlZm+AqlxuqyCpB1ScFoDW3CfPWK7Gjobb1VK5gKyCnyYqu1ynebXTwZ+tCNIuT5BlD6AT5wrSZHBqrkDTmVMwaEkIYRNNGjYV3pM1GH1G2M0USN9GYh6piuFuA2sD8UHBuG58h8llHDwWLT6CgIJ2q4pOlkMthqxABxHNPjlkHrPCC5Vw/xPlMeFedPwsbGx1hiLTqRi+Kp5h5zoiq952OaPO2o19FD4gkZct+FXcoQX9mQgfxBLvdTF4Ne2zqc/i4upRXC8rILhHG+4rWOuaMLNW922sAsirRn8oFEwDPIiq/hSix+wQj6PJexwEKWwRHLO/eRgaoJ9ceZZ5FeCI="
+  "notes": "ChatGPT hält sich beim Pflegen der Website kürzer: Es schreibt gleich einen vollständigen Beitrag und zeigt nur ihn mit einer kurzen Frage.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.18.5.zip",
+  "sha256": "a856d8f7308c83903df18e6270f7f19081edd584febe933a15103fa780acd24b",
+  "opensslSignature": "Zo4nXaMZQNNJ7DLbniWy91c5G161SB91924clQG+io912ACp//Swk/0uSZEVMw2Kqy3XDlH8T1P+wTk3kfKD/ocZJENB5S8xyf+fMKvlOBFz6i5xPOW4M5pycVE2T2GM/z1XsnynItt5EMHrX1dbSeVNc78UISGJVT6R2J3Ti+AF6VjogyayrTlM/gwRFdFjK61Nc1Jm0s9f8gAUEig+iLXS0EKXtnJw909qJgoFS1wbmi+rJJnoNhvdhohb6qz7+tqIBYHbVWIC1cgmzPOAVbadE/Gm3wpavtYvybAmCM4P6PkrH4f4OXgcs7ZLowzsOlDx4dzH+WI6QQdMJRF3kbNbdTpsIIW2N5OPGdep69e9MMI9tiag9oCWoO79+n/VeNG9cDzsiX4D1qtFWkx3gEycNTObBBKCH4xYmXoEiDLp+wOeJbuvbR8qbZ0JxT2g4o1lBPY7385fkI2YsKVS/xFQ+thB6SSIywwAUS2LN9h4TSJXQIWta1JxPUdBo+Hv80LmC6Tv6HXPvMovR9IbwMCD0boVP78zjJgKdj1HszU3W8Ja8d8FVFShUhHcDmwTOYMCurSfvZpUPb9J2/dOYk03t7JQMX6TsEoB+lmYyCdU4cQyHrkADP8HzjoOK9wWOIZRRr1b9d682rn00iF0dZA/q9iU8sTQDgSG3LyG/nM="
 }
