@@ -1,10 +1,10 @@
 {
-  "version": "1.18.5",
-  "tag": "v1.18.5",
+  "version": "1.19.0",
+  "tag": "v1.19.0",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "ChatGPT hält sich beim Pflegen der Website kürzer: Es schreibt gleich einen vollständigen Beitrag und zeigt nur ihn mit einer kurzen Frage.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.18.5.zip",
-  "sha256": "a856d8f7308c83903df18e6270f7f19081edd584febe933a15103fa780acd24b",
-  "opensslSignature": "Zo4nXaMZQNNJ7DLbniWy91c5G161SB91924clQG+io912ACp//Swk/0uSZEVMw2Kqy3XDlH8T1P+wTk3kfKD/ocZJENB5S8xyf+fMKvlOBFz6i5xPOW4M5pycVE2T2GM/z1XsnynItt5EMHrX1dbSeVNc78UISGJVT6R2J3Ti+AF6VjogyayrTlM/gwRFdFjK61Nc1Jm0s9f8gAUEig+iLXS0EKXtnJw909qJgoFS1wbmi+rJJnoNhvdhohb6qz7+tqIBYHbVWIC1cgmzPOAVbadE/Gm3wpavtYvybAmCM4P6PkrH4f4OXgcs7ZLowzsOlDx4dzH+WI6QQdMJRF3kbNbdTpsIIW2N5OPGdep69e9MMI9tiag9oCWoO79+n/VeNG9cDzsiX4D1qtFWkx3gEycNTObBBKCH4xYmXoEiDLp+wOeJbuvbR8qbZ0JxT2g4o1lBPY7385fkI2YsKVS/xFQ+thB6SSIywwAUS2LN9h4TSJXQIWta1JxPUdBo+Hv80LmC6Tv6HXPvMovR9IbwMCD0boVP78zjJgKdj1HszU3W8Ja8d8FVFShUhHcDmwTOYMCurSfvZpUPb9J2/dOYk03t7JQMX6TsEoB+lmYyCdU4cQyHrkADP8HzjoOK9wWOIZRRr1b9d682rn00iF0dZA/q9iU8sTQDgSG3LyG/nM="
+  "notes": "Öffnungszeiten: Urlaub und Sonderzeiten stehen jetzt direkt unter den Wochentagen im selben Formular, auch auf der Website ohne Verwaltung. Neu ist eine kurze Anzeige der üblichen Zeiten, etwa „Mo–Fr 08:00–12:00“ im Fuß der Seite. Nach dem Speichern aktualisieren sich alle Anzeigen der Öffnungszeiten auf der Seite.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.19.0.zip",
+  "sha256": "7b0b590601c6f6a743ee6f93fa499ba9274824853bd1db78c935b01d0427733a",
+  "opensslSignature": "HO33yrbWF+OILb1BYt7xG+xsM39AfKaCynCpYQObzwJDN4xH4+LHkpNhTFV+zt7z2LEMyPG3/bDD4eDcwqhzr/mZJVq72fygMVwOZFtJOwUUc8yafTd87dDMpL8nlX1j3QbVv9uqnXBG590d69Cnr65po2MdH+WVZhNX6nTKFu4R+Abef7dGoVZnsk54WDUj6dbQ4Ex/MFfE9ipHa40ws+wKxuCHfTb4cMm1DzGwuleQ3tDuYCeB/+iKIlse0ldSKei2x3U/nc/a1Cknzy3swGoHcJXPvUqLQtXoYOTQwyPlf6oE+2E7LW/ZaFzzKoF2ypjBGcVpApciZ/Q7EVnpTFgN0S4UZ2PQQabsh/qakERHonhpZCq6BxlNoxsV74vQWK/4CnqxVarEai0UJO4s+vPmWKonxMXhf52zc0gt3bv3+ppQear+UeBZuZ1uL/yG1n/ISrxiWsmglsECmhaM+E9zjXrCtr6UYmfzF4xjrC2TdzFsJfaAlghCvcKJhpyAyQaz7I8d5E9zEhUCt8hwqV/9scvIscxAQ8bdkx14NaMKhrro1dPE/BV2DusHp+qLwqSbgW/Z0kifZ5YRULuVJtDs40IH5Aqm6OK1rnuQ++YuJlyDC9wxFv8R9XHTT3PubodFvftDlrDotL+SENDxIRHp9r1pV+23oB1zX5hru3g="
 }
