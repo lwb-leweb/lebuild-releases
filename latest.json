@@ -1,10 +1,10 @@
 {
-  "version": "1.19.1",
-  "tag": "v1.19.1",
+  "version": "1.19.2",
+  "tag": "v1.19.2",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "Beim Seitenwechsel blitzen für angemeldete Benutzer keine Knöpfe mehr links oben auf: Der Editor erscheint erst, wenn er fertig geladen ist.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.19.1.zip",
-  "sha256": "0a5d4dd86e7ba156c079c70a91e9a2c30dfd44e31a5f448da283000a1bb2f6a9",
-  "opensslSignature": "JoE2N7l2hBJt4J66sCUadJyurNfu7IgGkJXFuWJC9ptb59dcZNj0GZVa1ObrAcLz6KdXrHEwvJWYIX0MH6NUCWQLmhjEmePTLXPLqabRa1CDQKvlZb6Xv9la7pZJ3vlVuJjVNKMj3xUc6ZULMcEwlCId5kCguYpxxYA7in4RmbrmMLfFyYHPfS0BD9NSjC55v61FxrBDLkOg4U97XxobApMNHzCFTb7WGplOBfHfo77OFpHgJbVFeRRO6E1mSqvxAj8oVVPh/j2EbIM+VgHmjvTT+T652WgIaTptSW7NdrGn05iqxK/p70NfNjTCpnmlwpEdPVLHm0uyWCLCWkwOJ/VeFk1toslPV3DKijQ/suBILe0yAYvxrryo2DOiLuR2QJN/x83LnBbZq8nZhJKARNxw/bJkS8BYvmQ43g2Sldfp9Lslf/tYgbiH3vjsTY7nvjq9npuoLRnM2zyy/1mrBW1kbIpgwlpfyPQiXy3+EVQpKaqayAdbP7WSilJm5SI4wjVaQbFJRwVw+EKYq+SypcP1Hd7nCvQfSJF8gVF6j6YXe5nZ2cstIyRBeUWF20hZsoBcSehtGKDybIFRs7/EqS4/Wst8IElPViuwUfq1/TGLw9H7Xkb3AAa0hoyCLOpjSKeGI0C/yYAe1YVVGz493zff6zPIQEkhXHWcBetaMik="
+  "notes": "Mit Facebook verbinden: Seiten, die zu einem Business-Portfolio gehören und in der Liste von Facebook fehlen, werden jetzt einzeln abgefragt, wenn sie im Dialog ausgewählt sind.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.19.2.zip",
+  "sha256": "38ee8dde9b018559fb8862506ed0978394e6e0c9344a3849e076e305fe382da8",
+  "opensslSignature": "s/7jzNShUZ4eFCjJaNny19I8E08duCUEGOUoXr4Pd0TDlBIKAi6sa6QVTyRQdIuZNKuwGEmXaTwAJUtyJfyDWMiSakXJsSt+QJEs9/VZpMdXic4Srf9nNf+JdeYyR2zYmCS5TFOBGzcUM7XEZ1DzUHhPOFx4wGB6BA8LUUe8p3UwpfwRrjWPWrnrmmGl49scQId0zTgeG+pd00J2Vb8JQAC+8DjLifl6ZtngVbeQyGKwE0QnN75efhzRmPf5EE2khZ9Rj6LnE+7LEaAwdn2nxYCRPXCjvvgqfU5sCVsJayrvhwYdzfrJJMFMvevxjiK9LVKr5SdbU+cWyFdfija4DSCO/uhLvCYOQycDpU7AZaYn9meDaXfZpTsrBgo9c/gMvbMD+cfTp9UO5gKtByk82MYwSQWzqirnbz1tiPZCJKwyjH4AaodDBDdN3YWtP+8CDjwuMswUelK3/s5tUk18UY33wGENCy05uhVSDJpnQPtl/MLUsrwYd9vho3IEgp0/Lq61BoGhH3Gr9yn/6fR1nU6AfNv+0TvTJYTsAfAmw2HopXFi+mdQ2JzyrG65hN+UUWwp4ViSeoPK5Wirv+QQTkmuv/v7G7dcCn4h8EwI0GAlTqCVyP1nRPfiC0QXTUSy8doukLNfHFPeGW/C7iEdDHqqDKyXulV9mr2yAmyGUcA="
 }
