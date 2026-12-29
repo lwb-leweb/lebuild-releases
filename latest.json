@@ -1,10 +1,10 @@
 {
-  "version": "1.19.2",
-  "tag": "v1.19.2",
+  "version": "1.20.0",
+  "tag": "v1.20.0",
   "requiresConfirmation": false,
   "minPhp": "8.3",
-  "notes": "Mit Facebook verbinden: Seiten, die zu einem Business-Portfolio gehören und in der Liste von Facebook fehlen, werden jetzt einzeln abgefragt, wenn sie im Dialog ausgewählt sind.",
-  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.19.2.zip",
-  "sha256": "38ee8dde9b018559fb8862506ed0978394e6e0c9344a3849e076e305fe382da8",
-  "opensslSignature": "s/7jzNShUZ4eFCjJaNny19I8E08duCUEGOUoXr4Pd0TDlBIKAi6sa6QVTyRQdIuZNKuwGEmXaTwAJUtyJfyDWMiSakXJsSt+QJEs9/VZpMdXic4Srf9nNf+JdeYyR2zYmCS5TFOBGzcUM7XEZ1DzUHhPOFx4wGB6BA8LUUe8p3UwpfwRrjWPWrnrmmGl49scQId0zTgeG+pd00J2Vb8JQAC+8DjLifl6ZtngVbeQyGKwE0QnN75efhzRmPf5EE2khZ9Rj6LnE+7LEaAwdn2nxYCRPXCjvvgqfU5sCVsJayrvhwYdzfrJJMFMvevxjiK9LVKr5SdbU+cWyFdfija4DSCO/uhLvCYOQycDpU7AZaYn9meDaXfZpTsrBgo9c/gMvbMD+cfTp9UO5gKtByk82MYwSQWzqirnbz1tiPZCJKwyjH4AaodDBDdN3YWtP+8CDjwuMswUelK3/s5tUk18UY33wGENCy05uhVSDJpnQPtl/MLUsrwYd9vho3IEgp0/Lq61BoGhH3Gr9yn/6fR1nU6AfNv+0TvTJYTsAfAmw2HopXFi+mdQ2JzyrG65hN+UUWwp4ViSeoPK5Wirv+QQTkmuv/v7G7dcCn4h8EwI0GAlTqCVyP1nRPfiC0QXTUSy8doukLNfHFPeGW/C7iEdDHqqDKyXulV9mr2yAmyGUcA="
+  "notes": "Lange Einträge sind jetzt in Sektionen gegliedert, die sich auf- und zuklappen lassen; zugeklappt zeigt jede kurz, was darin steht. Dazu Korrekturen: Beim Wiederherstellen einer früheren Version ist die Seite gesperrt, sehr lange Dateinamen lassen sich hochladen, „Jetzt abrufen“ im Social Feed behält ungespeicherte Eingaben, das Kontaktformular meldet „zu groß“ nicht mehr, sobald die Datei getauscht ist, und ein Fehler in einem Content-Typ legt keinen anderen mehr lahm.",
+  "zipUrl": "https://raw.githubusercontent.com/lwb-leweb/lebuild-releases/main/releases/v1.20.0.zip",
+  "sha256": "6924c188fa118d142785e1af14cbac0d8f700c19c2dcc279bb77d1c8a0a138c9",
+  "opensslSignature": "M7EJSczW+EEVq38mU8QHAsx+sfhsEcZAKfCJuGs9nm0UcOUFeW4sPAK5xUDM+OKgoHpU8+Muvhv+7ruMvG2CjL5TvxMS2Fyh8gQtjymkdhHUtAXxa2XOsL9zdUdZTKrVCjSP1jnnnq1pbAlZ7f0ZQvBq+6YLNzePa4QfX433h3EfvR/53iD7RogO/uy24iIKRlaX4XfPmGZGVOgxV8YXmwYPqA+NJwTyPEtq0pn4v3YI4EogOb22eJLHFkrmNPpjn3vt+RIm1WhrL/FoLMsH0NMep4NICx1o+kmGTPBZT66T87rplbLPHYmslR9BpzpHhWIP2CSSwGS4E0ATLguESwOHDSrM71th6o/jzva8NC10r267BFtzC8GSNn/U1x8rfEYlM1xY5JhbYDttylLtWzRJQHwGlAIVGb+WIkNBUjh2uDJtaLoiQ0KZYVn87acjwI3BC6v+kzCowULFJLBPcQV1rI5FVQ7Tcmk2zLk+Eys+eEXSbMW5d327Don3ITUie8QVpBMxVQQNecN+0xAkpPn8NBjABecbwZWwg2+2T47B8hOxWSBf4UjbaIl6Pp/HfG4iY5d7Q7CEN5HcKp0F7k7XtZX1yJQW1HxyMh03a+w7hai3gg3HJT407rVOkuNMmUqs0avG1utLSBpee3SmgFVGFjocu5S+catdTNqp1Xo="
 }
